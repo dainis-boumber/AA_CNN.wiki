@@ -18,7 +18,7 @@ There are 20 directories named after the authors. Each contains 20 papers in .tx
 
 ## Some statistics
 
-100 papers out of 400 have more than one author from the 20 listed, with the number of authors ranging from 1 to 3 and the average being 1.2925.  To evaluate the performance on the ML Papers dataset, five-fold cross validation was used, with the confidence test on accuracy against CNN-non-static resulting in $p=0.0828$.
+100 papers out of 400 have more than one author from the 20 listed, with the number of authors ranging from 1 to 3 and the average being 1.2925. For 5-fold cross-validation using our CNN, $p=0.0828$.
 
 ## Download
 
