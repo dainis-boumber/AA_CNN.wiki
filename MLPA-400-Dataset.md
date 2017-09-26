@@ -22,7 +22,7 @@ There are 20 directories named after the authors. Each contains 20 papers in .tx
 
 ## Download
 
-The data is located in `./ml_dataset` directory. You can also obtain it as a tarball from
+The data is located in `./ml_dataset` directory of this repsitory. You can also obtain it as a tarball from
 
 `https://drive.google.com/open?id=0B_LjdXSWGw1YR2dIek95bGFfZEE`
 
