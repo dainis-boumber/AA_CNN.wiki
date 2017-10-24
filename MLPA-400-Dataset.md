@@ -26,5 +26,7 @@ The data is located in `./ml_dataset` directory of this repsitory. You can also 
 
 `https://drive.google.com/open?id=0B_LjdXSWGw1YR2dIek95bGFfZEE`
 
+Full data dump including the pdfs, the extracted but unparsed and uncleaned text:
 
+https://drive.google.com/file/d/0B_LjdXSWGw1YNDJ4ZUlBSk45ZWc/view?usp=sharing
 
